@@ -34,3 +34,4 @@ Put up listing: https://github.com/JungYang123/Bookswap/issues/25
 
 # Class Diagrams: 
 This section shows the conceptual and detailed class diagrams used in our MVP implementation. The diagrams include our main classes, such as User, Book, Listing, SearchFilter along with their attributes and relationships. These diagrams help illustrate how data flows through our frontend and backend.
+<img width="986" height="791" alt="image" src="https://github.com/user-attachments/assets/b8acd7d7-4ee0-4983-993d-fbd376d7000e" />
