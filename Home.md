@@ -12,17 +12,24 @@ We are putting together a website to help facilitate the purchasing and trading 
 
 
 # Use Cases : 
-We added a Use Cases section to explain the main functionalities of our system. Our use case diagram shows how different users interact with our product to create accounts, search for books, view book details, list books for sale, contact sellers, and more. Each use case is briefly explained and linked to the related GitHub feature issue for easy reference.
+We added a Use Cases section to explain the main functionalities of our system. Our use case diagram shows how different users interact with our product to create accounts, search for books, view book details, list books for sale, contact sellers, and more. Each use case is linked to the related GitHub feature issue for easy reference.
 <img width="971" height="998" alt="image" src="https://github.com/user-attachments/assets/0dd0a9ca-c876-43ab-8e23-2b9c743f952c" />
 
-Purchase book:
-Borrow book:
-Create account:
-View listing:
-Trade book:
-Search listings:
-Message user:
-Put up listing: 
+Purchase book: https://github.com/JungYang123/Bookswap/issues/16
+
+Borrow book: https://github.com/JungYang123/Bookswap/issues/21
+
+Create account: https://github.com/JungYang123/Bookswap/issues/24
+
+View listing: https://github.com/JungYang123/Bookswap/issues/25
+
+Trade book: https://github.com/JungYang123/Bookswap/issues/21
+
+Search listings: https://github.com/JungYang123/Bookswap/issues/14
+
+Message user: https://github.com/JungYang123/Bookswap/issues/18
+
+Put up listing: https://github.com/JungYang123/Bookswap/issues/25
 
 
 # Class Diagrams: 
