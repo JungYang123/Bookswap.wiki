@@ -11,6 +11,7 @@ We are putting together a website to help facilitate the purchasing and trading 
 <img width="1858" height="917" alt="image" src="https://github.com/user-attachments/assets/42b1fda2-c6c0-43b5-b0ce-fc9ef70ef389" />
 
 
-# Use Cases
+# Use Cases : 
+We added a Use Cases section to explain the main functionalities of our system. Our use case diagram shows how users can create accounts, log in, search for books, view book details, list books for sale, and contact sellers. Each use case is briefly explained and linked to the related GitHub feature issue for easy reference.
 
-# Class Diagrams
+# Class Diagrams: This section shows the conceptual and detailed class diagrams used in our MVP implementation. The diagrams include our main classes, such as User, Book, Listing, SearchFilter along with their attributes and relationships. These diagrams help illustrate how data flows through our frontend and backend.
