@@ -4,11 +4,12 @@ We are putting together a website to help facilitate the purchasing and trading 
 
 # Features we are currently working on: 
 
-* User account creation
+* Payment processing
+* Seller book upload
+* Borrow/rental capability
+* User messaging
+* GMU ID photo upload
 
-* Book listing interaction
-
-<img width="1858" height="917" alt="image" src="https://github.com/user-attachments/assets/42b1fda2-c6c0-43b5-b0ce-fc9ef70ef389" />
 
 
 # Use Cases : 
